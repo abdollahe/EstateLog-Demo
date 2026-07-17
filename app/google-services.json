@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1087659328208",
+    "firebase_url": "https://friendlychat-526d1.firebaseio.com",
+    "project_id": "friendlychat-526d1",
+    "storage_bucket": "friendlychat-526d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087659328208:android:619fdd749d7809664414d5",
+        "android_client_info": {
+          "package_name": "au.com.boundless_systems.estatelog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEVvBGn8Y7qxSdsj9z8JnA1zx7i-mSjmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087659328208:android:b5d75907de594a2d",
+        "android_client_info": {
+          "package_name": "com.google.firebase.codelab.friendlychat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEVvBGn8Y7qxSdsj9z8JnA1zx7i-mSjmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
